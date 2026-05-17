@@ -1,6 +1,6 @@
-# 🧮 Calculadora — Testes Unitários com Pytest
+# Calculadora — Testes Unitários com Pytest
 
-Projeto desenvolvido como atividade avaliativa (VA2) da disciplina de Qualidade de Software, com foco na escrita de testes unitários utilizando o framework **Pytest**.
+Projeto desenvolvido como atividade avaliativa da disciplina de Qualidade de Software, com foco na escrita de testes unitários utilizando o framework **Pytest**.
 
 ---
 
