@@ -1,0 +1,17 @@
+
+# Executar com detalhes (verbose)
+pytest -v
+
+# Executar um arquivo específico
+pytest tests/test_calculadora.py
+
+# Executar um teste específico
+pytest tests/test_calculadora.py::test_somar_dois_numeros_positivos
+
+# Executar com cobertura
+pytest --cov=src --cov-report=html
+
+pytest --cov=src --cov-report=term-missing
+
+# Executar com saída colorida e detalhada
+pytest -v --color=yes
